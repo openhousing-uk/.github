@@ -1,0 +1,55 @@
+name: Suggest a project
+description: Tell us about a model, dataset, standard, template or tool the sector could build or share together.
+title: "Project idea: "
+labels: ["project idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a project. It can be finished, half-built or just an idea. Plain English is perfect.
+
+        Open Housing projects tend to work best when they're **the same for every landlord**, because the law, regulation or resident safety makes them so, and **don't need personal data**.
+  - type: textarea
+    id: what
+    attributes:
+      label: What is it?
+      description: In a sentence or two.
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would use it, and what problem does it solve?
+      description: For example, income teams working out rent increases, or tenants comparing their landlord.
+    validations:
+      required: true
+  - type: textarea
+    id: why-shared
+    attributes:
+      label: Why is it better built once and shared?
+      description: Is it the same for every landlord? Does anyone already sell or share something like it?
+  - type: dropdown
+    id: stage
+    attributes:
+      label: How far along is it?
+      options:
+        - Just an idea
+        - Something exists, but isn't shared yet
+        - Already open, and looking for a home
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Could you help look after it?
+      options:
+        - Yes, I'd like to be a steward
+        - I could contribute now and then
+        - Not right now
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Personal data
+      options:
+        - label: I haven't included any personal data about residents, colleagues or anyone else.
+          required: true

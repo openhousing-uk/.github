@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Housing website
+    url: https://openhousing.org.uk
+    about: What Open Housing is, its projects, and how to get in touch.
+  - name: Report a security problem
+    url: https://github.com/openhousing-uk/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not as an issue.
