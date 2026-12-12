@@ -12,6 +12,8 @@ Every housing association and council landlord does much the same work, yet each
 
 **[Housing clocks](https://github.com/openhousing-uk/housing-clocks)**: works out the legal deadline a social landlord in England must meet under Awaab's Law, the Housing Ombudsman's Complaint Handling Code and STAIRs, shows how it got there, and publishes the rules and hand-worked test cases as open files for other systems to use. [Work out a deadline →](https://clocks.openhousing.org.uk/)
 
+**[Housing updates](https://github.com/openhousing-uk/housing-updates)**: what a social landlord in England should tell a resident, when, and in what words, while a hazard, complaint or information request is dealt with. Each update is labelled law, guidance or good practice, with plain-English wording and hand-worked test cases as open files. [See what to tell residents →](https://updates.openhousing.org.uk/)
+
 *More to come. Got something the sector could share? [Suggest a project](https://github.com/openhousing-uk/.github/issues/new?template=suggest-a-project.yml).*
 
 ## How we work
